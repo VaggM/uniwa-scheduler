@@ -8715,6 +8715,14 @@ const appData = {
                     "area_id": 165
                 },
                 {
+                    "day": 2,
+                    "time_start": "15:00",
+                    "time_end": "18:00",
+                    "course": "\u0391\u039e\u0399\u039f\u039b\u039f\u0393\u0397\u03a3\u0397 \u03a4\u0397\u03a3 \u03a0\u0391\u0399\u0394\u0391\u0393\u03a9\u0393\u0399\u039a\u0397\u03a3 \u03a0\u03a1\u0391\u039e\u0397\u03a3",
+                    "professor": "",
+                    "area_id": 165
+                },
+                {
                     "day": 3,
                     "time_start": "11:00",
                     "time_end": "14:00",
@@ -8783,14 +8791,6 @@ const appData = {
                     "time_start": "12:00",
                     "time_end": "15:00",
                     "course": "\u0395\u039e\u0395\u03a1\u0395\u03a5\u039d\u0397\u03a3\u0397, \u0394\u0397\u039c\u0399\u039f\u03a5\u03a1\u0393\u0399\u039a\u039f\u03a4\u0397\u03a4\u0391 \u039a\u0391\u0399 \u039c\u0391\u0398\u0397\u03a3\u0397 \u03a3\u0395 \u0395\u039e\u03a9\u03a4\u0395\u03a1\u0399\u039a\u0391 \u03a0\u0395\u03a1\u0399\u0392\u0391\u039b\u039b\u039f\u039d\u03a4\u0391",
-                    "professor": "",
-                    "area_id": 164
-                },
-                {
-                    "day": 2,
-                    "time_start": "15:00",
-                    "time_end": "18:00",
-                    "course": "\u0393\u039b\u03a9\u03a3\u03a3\u0391, \u0394\u0399\u0393\u039b\u03a9\u03a3\u03a3\u0399\u0391 \u039a\u0391\u0399 \u0391\u039d\u0391\u03a0\u03a4\u03a5\u039e\u0397   ",
                     "professor": "",
                     "area_id": 164
                 },
