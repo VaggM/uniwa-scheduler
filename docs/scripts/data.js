@@ -6800,9 +6800,25 @@ const appData = {
                 },
                 {
                     "day": 4,
+                    "time_start": "14:00",
+                    "time_end": "17:00",
+                    "course": "\u039a\u0395\u0394\u0399\u0392\u0399\u039c",
+                    "professor": "",
+                    "area_id": 139
+                },
+                {
+                    "day": 4,
                     "time_start": "17:00",
                     "time_end": "21:00",
                     "course": "\u03a0\u039c\u03a3 \u0394\u0399\u039f\u0399\u039a\u0397\u03a3\u0397 \u039e\u0395\u039d\u039f\u0394\u039f\u03a7\u0395\u0399\u0391\u039a\u03a9\u039d \u0395\u03a0\u0399\u03a7\u0395\u0399\u03a1\u0397\u03a3\u0395\u03a9\u039d",
+                    "professor": "",
+                    "area_id": 139
+                },
+                {
+                    "day": 5,
+                    "time_start": "14:00",
+                    "time_end": "17:00",
+                    "course": "\u039a\u0395\u0394\u0399\u0392\u0399\u039c",
                     "professor": "",
                     "area_id": 139
                 },
@@ -7966,6 +7982,14 @@ const appData = {
                     "time_start": "09:00",
                     "time_end": "12:00",
                     "course": "ERASMUS",
+                    "professor": "",
+                    "area_id": 252
+                },
+                {
+                    "day": 4,
+                    "time_start": "15:00",
+                    "time_end": "17:00",
+                    "course": "\u039a\u03b1\u03c4\u03b1\u03c4\u03b1\u03ba\u03c4\u03ae\u03c1\u03b9\u03b5\u03c2",
                     "professor": "",
                     "area_id": 252
                 },
